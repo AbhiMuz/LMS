@@ -1,3 +1,1 @@
-DB password: O6nWVYJ15A8RfEKu
 
-mongodb+srv://abhi:O6nWVYJ15A8RfEKu@abhi-cluster1.3agrqax.mongodb.net/
